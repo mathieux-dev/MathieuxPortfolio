@@ -13,7 +13,7 @@ function App() {
       <div className="relative mx-auto min-h-screen max-w-screen-xl px-6 py-12 md:px-12 md:py-0">
         <a
           href="#about"
-          className="absolute left-0 top-0 block -translate-x-full rounded bg-gradient-to-br from-teal-400 via-blue-500 to-purple-600 px-4 py-3 text-sm font-bold uppercase tracking-widest text-white focus-visible:translate-x-0"
+          className="fixed left-0 top-0 z-50 block -translate-x-full rounded bg-gradient-to-br from-teal-400 via-blue-500 to-purple-600 px-4 py-3 text-sm font-bold uppercase tracking-widest text-white focus:translate-x-0"
         >
           Pular para o conteúdo
         </a>
