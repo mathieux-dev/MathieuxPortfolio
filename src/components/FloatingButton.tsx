@@ -1,12 +1,10 @@
-import React from 'react';
-
 export function FloatingButton() {
   const scrollToTop = () => {
     window.scrollTo({ top: 0, behavior: 'smooth' });
   };
 
   return (
-    <div className="absolute box-border caret-transparent right-4 bottom-4">
+    <div className="fixed bottom-4 right-4 z-30">
       <button 
         type="button" 
         onClick={scrollToTop}
