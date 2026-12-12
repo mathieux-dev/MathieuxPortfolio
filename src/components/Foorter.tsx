@@ -1,5 +1,3 @@
-import React from 'react';
-
 export function Footer() {
   return (
     <footer className="text-green-500 text-sm box-border caret-transparent leading-5 max-w-md pb-16 md:pb-0">

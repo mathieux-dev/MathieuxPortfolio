@@ -2,7 +2,7 @@
 
 🔗 **[Ver Portfolio Online](https://mathieux-dev.github.io/MathieuxPortfolio/)**
 
-Portfolio pessoal desenvolvido com React e TypeScript, apresentando experiências profissionais, projetos e informações de contato. O site é automaticamente deployado no GitHub Pages através de GitHub Actions sempre que há um push na branch main.
+Portfolio pessoal desenvolvido com React e TypeScript, apresentando experiência profissional, stack, projetos e contato. O site é automaticamente deployado no GitHub Pages através de GitHub Actions sempre que há um push na branch main.
 
 ## 🌐 Deploy
 
@@ -50,4 +50,4 @@ npm run build
 ## 📫 Contato
 
 - GitHub: [@mathieux-dev](https://github.com/mathieux-dev)
-- LinkedIn: [Matheus Mourão](https://www.linkedin.com/in/mateus-mourao/)
+- LinkedIn: [Mateus Mourão](https://www.linkedin.com/in/mateus-mourao/)

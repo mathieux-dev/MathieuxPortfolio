@@ -14,7 +14,7 @@ export function Header() {
 
   useEffect(() => {
     const handleScroll = () => {
-      const sections = ['about', 'experience', 'projects'];
+      const sections = navigationLinks.map((link) => link.id);
       const scrollPosition = window.scrollY + 200;
 
       for (const section of sections) {
@@ -38,14 +38,14 @@ export function Header() {
   }, []);
 
   return (
-    <header className="static box-border caret-transparent block flex-row justify-normal max-h-none min-h-0 min-w-0 w-auto py-0 top-auto z-10 md:sticky md:flex md:flex-col md:justify-between md:max-h-[1000px] md:min-h-[auto] md:min-w-[auto] md:w-[48%] md:py-24 md:top-0">
+    <header className="static box-border caret-transparent block flex-row justify-normal max-h-none min-h-0 min-w-0 w-auto py-0 top-auto z-10 md:sticky md:flex md:flex-col md:justify-between md:max-h-screen md:h-screen md:min-h-[auto] md:min-w-[auto] md:w-[48%] md:py-24 md:top-0">
       <div className="box-border caret-transparent min-h-0 min-w-0 md:min-h-[auto] md:min-w-[auto]">
         <h1 className="text-slate-200 text-4xl font-bold box-border caret-transparent tracking-[-0.9px] leading-10 md:text-5xl md:tracking-[-1.2px] md:leading-[48px]">
-          <a href="/" className="text-4xl box-border caret-transparent tracking-[-0.9px] leading-10 md:text-5xl md:tracking-[-1.2px] md:leading-[48px]">Mateus Mourão</a>
+          <a href="#about" className="text-4xl box-border caret-transparent tracking-[-0.9px] leading-10 md:text-5xl md:tracking-[-1.2px] md:leading-[48px]">Mateus Mourão</a>
         </h1>
-        <h2 className="text-slate-200 text-lg font-medium box-border caret-transparent tracking-[-0.45px] leading-7 mt-3 md:text-xl md:tracking-[-0.5px]">Desenvolvedor Full Stack</h2>
-        <p className="box-border caret-transparent leading-6 max-w-xs mt-4">Especializado em C#, .NET e arquitetura limpa e escalável.</p>
-        <nav aria-label="In-page jump links" className="box-border caret-transparent hidden md:block">
+        <h2 className="text-slate-200 text-lg font-medium box-border caret-transparent tracking-[-0.45px] leading-7 mt-3 md:text-xl md:tracking-[-0.5px]">Desenvolvedor Full Stack · .NET e IA</h2>
+        <p className="box-border caret-transparent leading-6 max-w-xs mt-4">APIs, microsserviços e agentes de IA com C#, .NET, NestJS e Python. Do legado em Delphi ao RAG em produção.</p>
+        <nav aria-label="Navegação da página" className="box-border caret-transparent hidden md:block">
           <ul className="box-border caret-transparent list-none w-max mt-16 pl-0">
             {navigationLinks.map((link) => {
               const isActive = activeSection === link.id;
@@ -80,7 +80,7 @@ export function Header() {
           </ul>
         </nav>
       </div>
-      <ul aria-label="Social media" className="items-center box-border caret-transparent flex list-none min-h-0 min-w-0 ml-1 mt-8 pl-0 md:min-h-[auto] md:min-w-[auto]">
+      <ul aria-label="Redes sociais" className="items-center box-border caret-transparent flex list-none min-h-0 min-w-0 ml-1 mt-8 pl-0 md:min-h-[auto] md:min-w-[auto]">
         {socialLinks.map((social) => {
           const IconComponent = iconMap[social.id];
           const isEmail = social.id === 'email';

@@ -27,6 +27,12 @@ export const navigationLinks: NavigationLink[] = [
     lineClass: "bg-slate-600 box-border caret-transparent block h-px min-h-0 min-w-0 w-8 mr-4 md:min-h-[auto] md:min-w-[auto]"
   },
   {
+    id: 'stack',
+    href: '#stack',
+    label: 'Stack',
+    lineClass: "bg-slate-600 box-border caret-transparent block h-px min-h-0 min-w-0 w-8 mr-4 md:min-h-[auto] md:min-w-[auto]"
+  },
+  {
     id: 'projects',
     href: '#projects',
     label: 'Projetos',
